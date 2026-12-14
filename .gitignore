@@ -13,8 +13,12 @@ index.js.map
 tsconfig.tsbuildinfo
 src/swagger-output.json
 src/api/helper/keys/
-config.bat
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
 .env.example
+
+# env files (secrets) - restored after malware removed the rule
+.env
+.env.*
+!.env.example
